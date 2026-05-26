@@ -1,5 +1,37 @@
 # Trademark Fee Calculator — Refactor Exercise
 
+## Development
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the test suite:
+
+```bash
+npm test
+```
+
+Run a sample quote:
+
+```bash
+npm run example
+```
+
+Run TypeScript checks without emitting build output:
+
+```bash
+npm run typecheck
+```
+
+Build compiled JavaScript and declaration files for `src/` into `dist/`:
+
+```bash
+npm run build
+```
+
 ## Context
 
 This folder contains a small TypeScript module that calculates filing fees for

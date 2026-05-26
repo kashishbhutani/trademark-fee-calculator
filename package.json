@@ -5,7 +5,9 @@
   "main": "dist/src/index.js",
   "types": "dist/src/index.d.ts",
   "scripts": {
-    "build": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "example": "npm run build && node examples/quote-example.js",
+    "typecheck": "tsc --noEmit",
     "test": "vitest run"
   },
   "keywords": [],
