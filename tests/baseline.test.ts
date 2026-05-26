@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { quote } from "../index";
+import { quote } from "../src";
 
 describe("baseline fee calculation behavior", () => {
   it("calculates a US standard quote", () => {
