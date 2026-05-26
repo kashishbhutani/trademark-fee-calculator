@@ -3,7 +3,7 @@
 
 import { calc } from "./trademark-fee-calc";
 import { fmtCurrency, toUsd, validate } from "./helpers";
-import { FeeInput } from "./types";
+import type { FeeInput } from "./types";
 
 export { calc } from "./trademark-fee-calc";
 export * from "./helpers";
